@@ -6,7 +6,7 @@
     "AssemblyVersion": "4.6.2.3001",
     "Description": "轻松领取并委托雇员进行探险。",
     "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/LienChan666/AutoRetainer",
+    "RepoUrl": "https://github.com/KindSheepOvo/AutoRetainer",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -16,9 +16,9 @@
     "AcceptsFeedback": true,
     "TestingAssemblyVersion": "4.6.2.3001",
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/LienChan666/DalamudPlugins/refs/heads/master/AutoRetainer/AutoRetainer-4.6.2.3001.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/LienChan666/DalamudPlugins/refs/heads/master/AutoRetainer/AutoRetainer-4.6.2.3001.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/LienChan666/DalamudPlugins/refs/heads/master/AutoRetainer/AutoRetainer-4.6.2.3001.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/KindSheepOvo/DalamudPlugins/refs/heads/master/AutoRetainer/AutoRetainer-4.6.2.3001.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/KindSheepOvo/DalamudPlugins/refs/heads/master/AutoRetainer/AutoRetainer-4.6.2.3001.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/KindSheepOvo/DalamudPlugins/refs/heads/master/AutoRetainer/AutoRetainer-4.6.2.3001.zip"
   },
   {
     "Author": "The Combat Reborn Team",
