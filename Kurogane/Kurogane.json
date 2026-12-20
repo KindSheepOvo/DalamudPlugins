@@ -2,7 +2,7 @@
   "Author": "Kurogane",
   "Name": "Kurogane",
   "InternalName": "Kurogane",
-  "AssemblyVersion": "0.1.0.0",
+  "AssemblyVersion": "0.1.0.1",
   "Description": "自动规划并执行生产与采集清单（需配合 Navex，内置 Raphael 求解器）。输入 /kuro 打开窗口，当前仅限国服测试使用。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/KindSheepOvo/DalamudPlugins",
@@ -25,6 +25,6 @@
   "LoadPriority": 0,
   "IconUrl": "https://raw.githubusercontent.com/KindSheepOvo/DalamudPlugins/refs/heads/master/Kurogane/icon.png",
   "Punchline": "自动生产与采集清单插件（国服测试版）",
-  "Changelog": "0.1.0.0 首次国服公开测试版。",
+  "Changelog": "0.1.0.1 国服测试版更新：1) 生产清单搜索自动排除随身已持有唯一物品及已解锁不可交易物品（保留可交易乐谱/宠物），未拥有唯一物品上限锁定为 1，剪贴板导入与启动前同步校验；2) 修复连续制作反复蹲起与制作笔记反复弹出，优化为件间零闪窗；3) 修复待机使用食药、极精炼药、强心剂与指南时误判失败停机的问题，并补充超时诊断日志。",
   "AcceptsFeedback": false
 }
