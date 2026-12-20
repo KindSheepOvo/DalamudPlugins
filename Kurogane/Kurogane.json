@@ -1,0 +1,30 @@
+{
+  "Author": "Kurogane",
+  "Name": "Kurogane",
+  "InternalName": "Kurogane",
+  "AssemblyVersion": "0.1.0.0",
+  "Description": "自动规划并执行生产与采集清单（需配合 Navex，内置 Raphael 求解器）。输入 /kuro 打开窗口，当前仅限国服测试使用。",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/KindSheepOvo/DalamudPlugins",
+  "Tags": [
+    "crafting",
+    "gathering",
+    "automation",
+    "list",
+    "universalis",
+    "raphael",
+    "cn"
+  ],
+  "CategoryTags": [
+    "utility"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/KindSheepOvo/DalamudPlugins/refs/heads/master/Kurogane/icon.png",
+  "Punchline": "自动生产与采集清单插件（国服测试版）",
+  "Changelog": "0.1.0.0 首次国服公开测试版。",
+  "AcceptsFeedback": false
+}
